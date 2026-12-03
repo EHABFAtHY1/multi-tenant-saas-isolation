@@ -226,8 +226,10 @@ The guide is deliberately incremental. Implement the smallest safe vertical slic
 2. [Tenant resolution and request context](docs/tenant-resolution.md)
 3. [Database isolation and relational integrity](docs/database-isolation.md)
 4. [Queues, cache, storage, and search](docs/async-cache-and-resources.md)
-5. [Testing and CI enforcement](docs/testing-and-ci.md)
-6. [Architecture decisions](docs/architecture-decisions.md)
+5. [Tenant-safe e-commerce workflows](docs/ecommerce-workflows.md)
+6. [Testing and CI enforcement](docs/testing-and-ci.md)
+7. [Architecture decisions](docs/architecture-decisions.md)
+8. [Implementation roadmap](docs/implementation-roadmap.md)
 
 ### Recommended implementation milestones
 
